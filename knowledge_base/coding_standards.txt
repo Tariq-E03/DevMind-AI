@@ -1,0 +1,10 @@
+Developer Coding Standards
+
+Use descriptive variable and method names.
+Follow SOLID principles.
+Avoid unnecessary code duplication.
+Prefer dependency injection over direct
+dependency creation when appropriate.
+Use meaningful exceptions.
+Avoid empty catch blocks.
+Preserve business logic during refactoring.

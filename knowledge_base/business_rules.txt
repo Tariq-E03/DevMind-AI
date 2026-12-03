@@ -1,0 +1,18 @@
+Demo Discount Service Business Rules
+
+Regular customers receive a 5 percent discount.
+Premium customers receive a 10 percent discount.
+VIP customers receive a 20 percent discount.
+
+Unknown, empty, and null customer types
+receive no discount.
+
+The current demo implementation accepts
+negative prices without throwing exceptions.
+
+The discount calculation is:
+
+Final Price = Price - (Price * Discount Rate)
+
+Do not introduce new validation rules
+without explicit business requirements.

@@ -1,0 +1,9 @@
+Software Testing Guidelines
+
+Follow Arrange Act Assert.
+Test normal scenarios and edge cases.
+Test null and empty inputs.
+Use parameterized tests when appropriate.
+Do not invent expected behavior.
+Base expected results on implemented business rules.
+Do not claim that generated tests were executed.

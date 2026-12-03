@@ -1,0 +1,23 @@
+Demo Company Software Development Standards
+
+C# and ASP.NET Core Guidelines:
+
+- Use dependency injection for service dependencies.
+- Preserve existing public method signatures
+  unless a breaking change is explicitly requested.
+- Never assume database column names.
+- Use explicitly typed SQL parameters.
+- Store connection strings in secure configuration.
+- Use nullable reference types appropriately.
+- Do not silently swallow exceptions.
+- Separate business logic from data access.
+- Do not introduce new libraries without justification.
+
+SQL Server Guidelines:
+
+- Use inclusive start and exclusive end date ranges.
+- Avoid BETWEEN with date-only upper boundaries
+  when filtering DATETIME values.
+- Verify execution plans before claiming
+  performance improvements.
+- Do not assume an index exists without evidence.

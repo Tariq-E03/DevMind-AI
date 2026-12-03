@@ -1,0 +1,9 @@
+REST API Development Guidelines
+
+Use appropriate HTTP status codes.
+Validate request data.
+Use DTOs for request and response models.
+Return meaningful error messages.
+Never expose sensitive internal exception details.
+Use appropriate JSON data types.
+Document authentication and authorization requirements.

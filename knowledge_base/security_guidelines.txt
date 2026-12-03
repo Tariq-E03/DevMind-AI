@@ -1,0 +1,9 @@
+Application Security Guidelines
+
+Use parameterized SQL queries.
+Never hardcode passwords or API keys.
+Store secrets using secure configuration.
+Validate untrusted input.
+Apply least privilege principles.
+Avoid unnecessary exposure of sensitive data.
+Do not log credentials or authentication tokens.

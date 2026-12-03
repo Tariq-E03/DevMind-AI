@@ -1,0 +1,10 @@
+SQL Server Best Practices
+
+Avoid SELECT * when specific columns are sufficient.
+Use parameterized queries.
+Avoid unnecessary functions on indexed columns
+inside WHERE conditions.
+Prefer date ranges instead of YEAR or MONTH
+filters when appropriate.
+Verify execution plans before adding indexes.
+Measure performance before and after optimization.
